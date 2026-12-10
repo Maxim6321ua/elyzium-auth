@@ -2,7 +2,7 @@
 
 ## Purpose
 Password registration and login, like on Java servers. Endstone plugin `auth` (package `endstone_auth`), entry point in `pyproject.toml`.
-Live copy runs on Elysium (`/opt/endstone/endstone-auth`, editable install) — this repo is the source of truth after 2026-11-30.
+Live copy runs on the Elysium server (editable install) — this repo is the source of truth after 2026-11-30.
 
 ## Structure
 - `src/endstone_auth/__init__.py` — plugin class, commands, events
@@ -16,4 +16,4 @@ Live copy runs on Elysium (`/opt/endstone/endstone-auth`, editable install) — 
 - Never commit server data (db, player files, tokens).
 
 ## Build and release
-`python -m build --wheel` → `dist/*.whl` → GitHub Release asset. Server deploy: backup to `/opt/backup/`, copy sources, restart `endstone.service`, check the log.
+`python -m build --wheel` → `dist/*.whl` → GitHub Release asset. Server deploy: back up, copy sources, restart the server, check the log.
