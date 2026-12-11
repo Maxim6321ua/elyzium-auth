@@ -50,6 +50,11 @@ pip install build
 python -m build --wheel   # the wheel appears in dist/
 ```
 
+## Author & license
+Made by **[Maxim6321ua](https://github.com/Maxim6321ua)** — **[Timoxa Craft Studio (TCS)](https://timoxacraft.com)**.
+
+Released under the [MIT License](LICENSE): you may use, change and share this plugin, also on servers with donations, as long as you keep the copyright notice with the author's name. If you fork it or build on it, please credit Timoxa Craft Studio and link back to this repository.
+
 ---
 
 ## 💬 Community
